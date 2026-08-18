@@ -1,0 +1,58 @@
+# =============================================================================
+# Feature Engineering Configuration
+# =============================================================================
+# Controls which features are computed and their default parameter values.
+
+# Default value for months_since_previous_inspection when a bridge has only
+# one inspection (inspection_sequence = 1). Based on standard 24-month
+# biennial inspection cycle.
+default_months_since_previous: 24.0
+
+# Toggle individual feature groups on or off.
+feature_toggles:
+  rate_of_change: true           # Delta in ratings between consecutive inspections
+  age_features: true             # bridge_age, months_since_first_inspection
+  structural_features: true      # operating/inventory rating ratios, structural eval
+  inspection_features: true      # sequence, frequency, time gaps
+  interaction_features: true     # condition×age, condition×traffic, age×structure_type
+  multi_component_indicator: true  # Combined deterioration trend across components
+  scour_risk: true               # Scour vulnerability encoding for waterway bridges
+  geographic_clusters: true      # County + functional class cluster statistics
+
+# Interaction feature definitions.
+# Each entry produces a new column as the product of the two source columns.
+interaction_features:
+  - name: "condition_x_age"
+    col_a: "lowest_applicable_rating"
+    col_b: "bridge_age"
+  - name: "condition_x_traffic"
+    col_a: "lowest_applicable_rating"
+    col_b: "aadt"
+  - name: "age_x_structure_type"
+    col_a: "bridge_age"
+    col_b: "structure_type_main_encoded"
+  - name: "scour_x_age"
+    col_a: "scour_risk_score"
+    col_b: "bridge_age"
+
+# Rate-of-change columns — component ratings whose deltas are tracked
+# across consecutive inspections for the same bridge.
+rate_of_change_columns:
+  - deck_condition
+  - superstructure_condition
+  - substructure_condition
+  - lowest_applicable_rating
+
+# Geographic clustering parameters.
+geographic_clusters:
+  # Columns used to define geographic groups.
+  group_by:
+    - county
+    - bridge_functional_class
+  # Minimum number of deteriorating bridges to flag a cluster.
+  deterioration_threshold: 3
+  # Statistics computed per cluster.
+  cluster_stats:
+    - mean_rating
+    - deterioration_rate
+    - poor_proportion

@@ -1,0 +1,58 @@
+# =============================================================================
+# Prioritization & Risk Scoring Configuration
+# =============================================================================
+# Defines how bridges are ranked for inspection priority using a composite
+# risk score and how they are assigned to priority tiers.
+
+# --- Risk score weights ---
+# Each component contributes to the final composite risk score (must sum to 1.0).
+# Formula:
+#   risk_score = w1*normalize(9 - predicted_rating)
+#              + w2*deterioration_probability
+#              + w3*condition_severity_score
+#              + w4*normalize(log(aadt + 1))
+#              + w5*survival_hazard_score
+#              + w6*geographic_cluster_factor
+risk_weights:
+  predicted_rating: 0.25        # Lower predicted rating → higher risk
+  deterioration_prob: 0.30      # Higher prob of deterioration → higher risk
+  condition_severity: 0.15      # Current condition class severity (Poor=1, Fair=0.5, Good=0)
+  aadt: 0.10                    # Higher traffic volume → greater consequence of failure
+  survival_hazard: 0.10         # Higher hazard from survival model → sooner class change
+  cluster_factor: 0.10          # Bridges in deteriorating clusters get risk premium
+
+# --- Condition severity mapping ---
+# Maps current condition_class to a severity score for the risk formula.
+condition_severity_scores:
+  Poor: 1.0
+  Fair: 0.5
+  Good: 0.0
+
+# --- Priority tier thresholds ---
+# Bridges are assigned to tiers based on their composite risk score.
+# Tiers are evaluated top-down; the first matching threshold applies.
+tier_thresholds:
+  critical: 0.80               # risk_score > 0.80 → Critical
+  high: 0.60                   # risk_score > 0.60 → High
+  medium: 0.35                 # risk_score > 0.35 → Medium
+  # Anything ≤ 0.35 is Low
+
+# --- Tiebreaker ---
+# When two bridges have equal risk scores, rank by this field descending.
+# Higher AADT means more traffic affected, so it ranks first.
+tiebreaker_field: "aadt"
+tiebreaker_direction: "descending"
+
+# --- Geographic cluster prioritization ---
+# Minimum number of high-risk bridges in a cluster to flag the cluster
+# for area-level inspection planning.
+cluster_alert_threshold: 3
+
+# --- Scenario simulator defaults ---
+scenario_simulator:
+  # Each inspection cycle is approximately this many months.
+  cycle_months: 24
+  # Maximum number of deferred cycles to simulate.
+  max_deferred_cycles: 5
+  # Cost multiplier per deferred cycle (maintenance cost grows with delay).
+  cost_multiplier_per_cycle: 1.3

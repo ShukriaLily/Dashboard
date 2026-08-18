@@ -1,0 +1,54 @@
+# =============================================================================
+# Data Cleaning Configuration
+# =============================================================================
+# Controls how raw bridge inspection data is cleaned, imputed, and validated
+# before feature engineering.
+
+# Strategy for filling missing numeric values.
+# Options: "median" (robust to outliers), "forward_fill", "mode"
+imputation_strategy: "median"
+
+# How to treat culvert-type structures whose deck, superstructure, and
+# substructure ratings are not applicable (only culvert_condition applies).
+# Options:
+#   "separate" — keep culverts separate; NaN deck/super/sub remain NaN and
+#                are excluded from those features
+#   "unified"  — treat culvert_condition as a proxy for all component ratings
+handle_culverts: "separate"
+
+# Strategy for handling condition ratings outside the valid NBI 0–9 range.
+# Options:
+#   "flag"    — mark invalid rows with a boolean column; keep original values
+#   "exclude" — remove rows with invalid ratings from training data
+#   "impute"  — replace invalid ratings using the imputation strategy
+invalid_rating_strategy: "flag"
+
+# Numeric columns that receive imputation when values are missing.
+# These correspond to the core inspection and inventory fields that models rely on.
+numeric_columns_to_impute:
+  - deck_condition
+  - superstructure_condition
+  - substructure_condition
+  - culvert_condition
+  - aadt
+  - operating_rating
+  - inventory_rating
+
+# Categorical columns decoded from numeric codes to human-readable labels.
+categorical_columns:
+  - structure_type_main
+  - maintenance_responsibility
+  - owner
+  - scour_critical
+
+# Column used to identify culvert-type structures (non-null indicates culvert).
+culvert_indicator_column: "culvert_condition"
+
+# Columns that should be NaN for culvert-type structures.
+culvert_nonapplicable_columns:
+  - deck_condition
+  - superstructure_condition
+  - substructure_condition
+
+# Key used to join inspection history with inventory data.
+join_key: "challenge_bridge_id"

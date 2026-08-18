@@ -1,0 +1,3118 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create directory structure: src/, src/models/, src/dashboard/, src/dashboard/pages/, src/dashboard/components/, tests/, tests/unit/, tests/property/, tests/integration/, notebooks/, configs/, docs/, outputs/, outputs/predictions/, outputs/reports/, outputs/artifacts/": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155129
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995172220
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995241947
+      }
+    ],
+    "1.2 Create pyproject.toml with all dependencies (lightgbm, xgboost, scikit-survival, shap, streamlit, pandas, numpy, scipy, scikit-learn, joblib, pyarrow, pyyaml, matplotlib, seaborn, plotly, hypothesis, pytest, pytest-cov, ruff, mypy, boto3)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155180
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995249937
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995309957
+      }
+    ],
+    "1.3 Create Makefile with all commands (setup, data, features, train, predict, evaluate, dashboard, test, lint, docker-build, docker-run, deploy, all, clean)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155212
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995317054
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995380320
+      }
+    ],
+    "1.4 Create Dockerfile for reproducible execution (python:3.10-slim, libgomp1, pip install -e .[dev])": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155248
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995386429
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995444933
+      }
+    ],
+    "1.5 Create .github/workflows/ci.yml for linting, type-checking, and testing": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155282
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995451677
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995516371
+      }
+    ],
+    "1.6 Create .env.example with AWS credential placeholders (AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, AWS_DEFAULT_REGION, S3_BUCKET)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155316
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995520902
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995542148
+      }
+    ],
+    "1.7 Create configs/ YAML files (cleaning.yaml, features.yaml, model_regression.yaml, model_classification.yaml, prioritization.yaml)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155348
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995545296
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995701248
+      }
+    ],
+    "1.8 Create .gitignore (ignore large data files, outputs, .env, __pycache__, .venv, *.joblib, *.parquet)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155382
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995705082
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995739587
+      }
+    ],
+    "1.9 Initialize src/__init__.py and src/models/__init__.py with package docstrings": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155415
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995742633
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995793870
+      }
+    ],
+    "2.1 Implement DataCleaner.load_raw_data() — parse all 4 CSVs (bridge_inspection_history.csv, bridge_inventory.csv, bridge_training_labels.csv, bridge_test_observations.csv) with proper dtypes": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155449
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995810751
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786996081122
+      }
+    ],
+    "2.2 Implement DataCleaner.join_inventory() — join inspection history with inventory on challenge_bridge_id; log unmatched records and join match rate": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155482
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786996084732
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786996323893
+      }
+    ],
+    "2.3 Implement DataCleaner.impute_missing() — median imputation for numeric columns (deck_condition, superstructure_condition, substructure_condition, culvert_condition, aadt, operating_rating, inventory_rating); log imputation counts per column": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155560
+      },
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786996327792
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447362
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996473813
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996603660
+      }
+    ],
+    "2.4 Implement DataCleaner.handle_culverts() — identify culvert-type structures (culvert_condition populated, deck/super/sub are NaN); set non-applicable component ratings appropriately; flag as is_culvert column": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155595
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447413
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996611803
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996764218
+      }
+    ],
+    "2.5 Implement DataCleaner.decode_categoricals() — map structure_type_main, maintenance_responsibility, owner, bridge_functional_class, bridge_material_type, bridge_structure_type, scour_critical codes to labels per data dictionary": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155628
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447479
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996768060
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997053444
+      }
+    ],
+    "2.6 Implement DataCleaner.validate_ratings() — flag/handle condition ratings outside valid 0-9 range; log count of invalid values": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155666
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447527
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997057165
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997203839
+      }
+    ],
+    "2.7 Implement DataCleaner.generate_quality_report() — missingness rates per column, join match rate, invalid rating counts, culvert proportion, total observations, total unique bridges": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155697
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447579
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997207645
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997309631
+      }
+    ],
+    "2.8 Implement DataCleaner.clean() — orchestrate full pipeline; save cleaned Parquet to outputs/artifacts/": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155734
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447634
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997313589
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997503904
+      }
+    ],
+    "2.9 Add CLI entry point: python -m src.data_cleaner --inspections bridge_track/bridge_inspection_history.csv --inventory bridge_track/bridge_inventory.csv --labels bridge_track/bridge_training_labels.csv --test bridge_track/bridge_test_observations.csv": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155764
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447740
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997508202
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997597436
+      }
+    ],
+    "2.10 Write unit tests for each method with known edge cases (empty DataFrame, all-NaN column, culvert-only bridge, invalid rating values)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155803
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447793
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997601298
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997852163
+      }
+    ],
+    "3.1 Implement FeatureEngine.compute_rate_of_change() — deck, superstructure, substructure, lowest_applicable_rating deltas per bridge sorted by inspection_sequence; first observation gets NaN/0 default": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155849
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447836
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997862533
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786998245118
+      }
+    ],
+    "3.2 Implement FeatureEngine.compute_age_features() — bridge_age = snapshot_year - year_built; months_since_first_inspection as provided in data": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155882
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447880
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786998254437
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786998398342
+      }
+    ],
+    "3.3 Implement FeatureEngine.compute_structural_features() — operating_rating, inventory_rating, structural_evaluation encoding, load_ratio = operating_rating / inventory_rating (handle division by zero)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995155921
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447928
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786998403387
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786998554423
+      }
+    ],
+    "3.4 Implement FeatureEngine.compute_inspection_features() — inspection_sequence, months_since_previous_inspection, inspection_frequency_months encoding; default months_since_previous=24.0 for first observation": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156000
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996447994
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786998558514
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786998745799
+      }
+    ],
+    "3.5 Implement FeatureEngine.compute_interaction_features() — condition_x_age, condition_x_traffic, age_x_structure_type, scour_x_age interaction terms": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156036
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448123
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786998749757
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786998955159
+      }
+    ],
+    "3.6 Implement FeatureEngine.compute_multi_component_indicator() — combined deterioration trend: average rate-of-change across all applicable component ratings for each bridge": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156071
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448173
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786998959272
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999093327
+      }
+    ],
+    "3.7 Implement FeatureEngine.compute_scour_risk() — encode scour_critical as numeric risk factor (higher value = more vulnerable); only for bridges over waterways": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156115
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448211
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999097270
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999249405
+      }
+    ],
+    "3.8 Implement GeographicFeatureEngine.identify_clusters() — group bridges by county + functional_class into geographic clusters": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156160
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448252
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999253610
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999398010
+      }
+    ],
+    "3.9 Implement GeographicFeatureEngine.compute_cluster_stats() — cluster_mean_rating, cluster_deterioration_rate, cluster_poor_proportion per cluster": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156189
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448296
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999401932
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999578779
+      }
+    ],
+    "3.10 Implement GeographicFeatureEngine.flag_deterioration_clusters() — n_nearby_deteriorating count (bridges in same cluster that deteriorated)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156238
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448385
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999583070
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999764189
+      }
+    ],
+    "3.11 Implement FeatureEngine.engineer() — orchestrate all feature computation; save engineered features to outputs/artifacts/features.parquet": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156279
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448473
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999768536
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999957254
+      }
+    ],
+    "3.12 Write unit tests for rate-of-change with known 3-inspection bridge (verify N-1 deltas computed correctly)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156330
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448528
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999965154
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999973220
+      }
+    ],
+    "3.13 Write unit tests for edge cases (single inspection bridge, culvert-only bridge with no deck/super/sub, missing year_built, aadt=0)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156364
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448565
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999977370
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999997541
+      }
+    ],
+    "4.1 Implement 70/30 train/validation split using GroupKFold by challenge_bridge_id — no bridge appears in both train and validation sets; ~718 train rows, ~307 validation rows": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156398
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448612
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1787000009737
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1787000246949
+      }
+    ],
+    "4.2 Implement RatingRegressionModel with LightGBM — train with early stopping on validation RMSE; ordinal-aware objective": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156431
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448669
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1787000256618
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1787000525791
+      }
+    ],
+    "4.3 Implement XGBoost regressor variant with same interface and early stopping": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156515
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448733
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1787000534372
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008464416
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008469109
+      }
+    ],
+    "4.4 Implement quantile regression (10th, 90th percentile) for prediction intervals using LightGBM quantile objective": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156562
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448808
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008439825
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008488553
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008951494
+      }
+    ],
+    "4.5 Evaluate: compute RMSE, MAE, R² on the 30% validation set; report per-condition-class performance": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156596
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448867
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008439966
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008960411
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009223073
+      }
+    ],
+    "4.6 Implement prediction clipping to [0, 9] range with logging of clipped count": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156632
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448951
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008440060
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009234804
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009460498
+      }
+    ],
+    "4.7 Verify no data leakage — ensure for any training observation at time t for bridge b, no features from bridge b at time > t are used": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156665
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996448999
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008440218
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009469764
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009700880
+      }
+    ],
+    "4.8 Save trained models as .joblib artifacts to outputs/artifacts/": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156698
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449043
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008440345
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009470867
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009704418
+      }
+    ],
+    "4.9 Log hyperparameters, metrics, and feature importances to outputs/reports/training_report.json": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156732
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449077
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008440462
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009715155
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010207066
+      }
+    ],
+    "4.10 Create notebook notebooks/03_modeling.ipynb showing training process, validation results, and feature importances": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156817
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449143
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008440592
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009720820
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010207680
+      }
+    ],
+    "5.1 Implement DeteriorationClassifier with LightGBM — handle class imbalance with scale_pos_weight computed from training prevalence": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156848
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449217
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008440701
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008489524
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008950576
+      }
+    ],
+    "5.2 Implement XGBoost classifier variant with same imbalance handling": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156882
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449293
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008440800
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008961457
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009224125
+      }
+    ],
+    "5.3 Implement probability calibration (isotonic regression on the 30% validation set)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156915
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449361
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008440855
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009235824
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009461086
+      }
+    ],
+    "5.4 Evaluate: AUC-ROC, PR-AUC, F1-score on validation set; report confusion matrix": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156953
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449411
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008440957
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009472240
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009702056
+      }
+    ],
+    "5.5 Document positive class prevalence in training data and justify decision threshold (default 0.5, or optimized via PR curve)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995156998
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449450
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441086
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009716620
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010209290
+      }
+    ],
+    "5.6 Save trained classifiers as .joblib to outputs/artifacts/": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157045
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449485
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441139
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009719232
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010210339
+      }
+    ],
+    "5.7 Verify calibrated probabilities are in [0, 1] for all validation and test observations": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157120
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449529
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441183
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010220082
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010422692
+      }
+    ],
+    "5.8 Add classification results to modeling notebook (ROC curve, PR curve, calibration plot)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157227
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449609
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441233
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010221397
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010423655
+      }
+    ],
+    "6.1 Define survival targets — time (in months) until condition class worsens (Good→Fair or Fair→Poor); event = 1 if worsened, 0 if censored (still in same class at last observation)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157256
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449684
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441274
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008490557
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008949314
+      }
+    ],
+    "6.2 Implement SurvivalModel using scikit-survival RandomSurvivalForest": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157297
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449750
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441326
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008962440
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009224968
+      }
+    ],
+    "6.3 Train on bridges with sufficient history (>= 2 inspections); use same 70/30 GroupKFold split": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157337
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449799
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441371
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009237366
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009462401
+      }
+    ],
+    "6.4 Compute concordance index on validation set; target > 0.5 (better than random)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157429
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449842
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441455
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009473586
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009703329
+      }
+    ],
+    "6.5 Implement predict_hazard() and predict_time_to_class_change() for all 875 test observations": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157463
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449882
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441602
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009718183
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010211278
+      }
+    ],
+    "6.6 Integrate survival_hazard_score as an additional feature for the ensemble risk score": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157514
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449924
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441640
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010222757
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010424902
+      }
+    ],
+    "7.1 Implement EnsembleRegressor — weighted average of LightGBM + XGBoost predictions (+ survival hazard if available)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157582
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996449960
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441688
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010436489
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011025807
+      }
+    ],
+    "7.2 Auto-compute weights from inverse validation RMSE (better model gets higher weight)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157639
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450043
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441739
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011037951
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011345250
+      }
+    ],
+    "7.3 Implement classification ensemble — average calibrated probabilities from both classifiers": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157689
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450123
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441788
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011039023
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011345956
+      }
+    ],
+    "7.4 Generate predictions for all 875 test observations; handle the 164 unseen bridges (no prior labels) by relying on feature-based generalization": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157731
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450167
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441857
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011044203
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011347418
+      }
+    ],
+    "7.5 Compute ensemble prediction intervals (union of component quantile intervals)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157782
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450227
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441932
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011358895
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011545330
+      }
+    ],
+    "7.6 Save predictions as outputs/predictions/bridge_predictions.csv with columns: inspection_observation_id, predicted_next_rating, deterioration_probability, prediction_interval_lower, prediction_interval_upper": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157815
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450268
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008441986
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011360168
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011546508
+      }
+    ],
+    "7.7 Validate: all ratings in [0,9], all probabilities in [0,1], all 875 observation IDs present, no NaN predictions": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157849
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450311
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442105
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011361389
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011547887
+      }
+    ],
+    "8.1 Implement ModelExplainer using SHAP TreeExplainer for both LightGBM regression and classification models": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157889
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450409
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442150
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011562123
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011854453
+      }
+    ],
+    "8.2 Compute global feature importance (mean |SHAP|) for regression and classification models; save rankings": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995157973
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450492
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442192
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011900157
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787012347263
+      }
+    ],
+    "8.3 Implement batch SHAP explanation for all 875 test predictions": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158012
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450534
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442242
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787012362474
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013687006
+      }
+    ],
+    "8.4 Implement get_top_features(observation, k=5) — top 5 contributors per prediction sorted by |SHAP| descending": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158048
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450574
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442291
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787012364105
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013687786
+      }
+    ],
+    "8.5 Implement partial dependence plots for top 5 globally important features": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158087
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450624
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442385
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787012365135
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013688617
+      }
+    ],
+    "8.6 Flag features with unexpected importance (e.g., inspection_observation_id, sequence-only features) for leakage review": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158131
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450728
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442473
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787012366668
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013690044
+      }
+    ],
+    "8.7 Save SHAP values to outputs/artifacts/shap_values.parquet and importance rankings to outputs/reports/feature_importance.json": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158187
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450851
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442533
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787012367903
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013691233
+      }
+    ],
+    "8.8 Create visualizations in notebooks/04_results_analysis.ipynb (SHAP summary plot, waterfall for example bridges, PDP plots)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158249
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450893
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442630
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013692693
+      }
+    ],
+    "9.1 Implement RiskScorer.compute_risk_score() using formula: 0.25*normalize(9-predicted_rating) + 0.30*deterioration_prob + 0.15*condition_severity + 0.10*normalize(log(aadt+1)) + 0.10*survival_hazard + 0.10*cluster_factor": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158306
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450931
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442694
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011564977
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011855808
+      }
+    ],
+    "9.2 Implement RiskScorer.assign_priority_tier() — Critical (>0.80), High (>0.60), Medium (>0.35), Low (<=0.35)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158338
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996450975
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442760
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011566499
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011856888
+      }
+    ],
+    "9.3 Implement RiskScorer.rank_bridges() — sort by risk descending; AADT as tiebreaker for equal scores": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158384
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451015
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442815
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011567932
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011858020
+      }
+    ],
+    "9.4 Implement RiskScorer.identify_priority_clusters() — group geographically-adjacent high-risk bridges by county for area-level recommendations": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158480
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451060
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442868
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011569607
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011859429
+      }
+    ],
+    "9.5 Implement ScenarioSimulator.simulate_deferred_inspection() — project rating trajectory for 1-5 inspection cycles (~24 months each) of deferral; enforce monotonicity (more deferral → equal or worse rating)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158515
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451100
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442908
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011902540
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787012346004
+      }
+    ],
+    "9.6 Implement ScenarioSimulator.compute_network_impact() — given a set of deferred bridges and N cycles, compute: total affected, bridges reaching Poor, average rating decrease, estimated cost multiplier": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158548
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451196
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008442958
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011904796
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787012346363
+      }
+    ],
+    "9.7 Export prioritized list as outputs/predictions/prioritized_bridges.csv with columns: challenge_bridge_id, predicted_next_rating, deterioration_probability, risk_score, priority_tier, top_contributing_factors, cluster_id": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158582
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451277
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443053
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011906827
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787012350627
+      }
+    ],
+    "9.8 Write tests: verify risk scores in [0,1], tier monotonicity, AADT tiebreaker, scenario monotonicity (more cycles → worse rating)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158615
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451316
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443192
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011908638
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787012349210
+      }
+    ],
+    "10.1 Create dashboard app structure: src/dashboard/app.py with multi-page layout using st.navigation": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158648
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451360
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443240
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013700047
+      }
+    ],
+    "10.2 Implement Network Overview page — tier distribution bar chart, bridge counts per tier, average predicted rating per tier, county-level summary": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158706
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451400
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443282
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013701269
+      }
+    ],
+    "10.3 Implement Bridge Explorer page — select bridge by ID, show predicted next rating, deterioration probability, confidence interval, SHAP waterfall chart, condition class transition risk": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158770
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451456
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443331
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013702878
+      }
+    ],
+    "10.4 Implement Historical Trends page — line chart of rating history per component + predicted next value + uncertainty band for selected bridge": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158805
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451508
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443377
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013704093
+      }
+    ],
+    "10.5 Implement Scenario Simulator page — slider for cycles deferred (1-5), show projected rating trajectory chart, network impact summary if multiple bridges selected": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158897
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451542
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443426
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013705463
+      }
+    ],
+    "10.6 Implement Geographic View page — clustered deterioration groups by county, highlight priority clusters, show cluster statistics": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158938
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451584
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443467
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013713001
+      }
+    ],
+    "10.7 Implement filtering sidebar — county, functional_class, condition_class, priority_tier, AADT range sliders": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995158971
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451628
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443528
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013712131
+      }
+    ],
+    "10.8 Add disclaimer banner on every page: \"Predictions are decision-support outputs. They do not declare bridges safe or unsafe. Human review required.\"": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159006
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451666
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443627
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013716443
+      }
+    ],
+    "10.9 Add high-uncertainty visual flag (prediction interval > 2 rating points → amber warning indicator next to bridge)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159047
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451710
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443681
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013714578
+      }
+    ],
+    "10.10 Implement Narrative & Story page — walkthrough of problem context, approach, key findings, and actionable insights for non-technical audience and live demos": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159082
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451750
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443783
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013710662
+      }
+    ],
+    "10.11 Add model limitations section accessible from sidebar — small dataset caveats, single-inspection bridge uncertainty, culvert vs bridge differences": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159114
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451884
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443846
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013721011
+      }
+    ],
+    "10.12 Test dashboard loads without errors with all artifacts present in outputs/": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159172
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451927
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443913
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013722344
+      }
+    ],
+    "10.13 Add make dashboard command to Makefile: streamlit run src/dashboard/app.py": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159206
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996451966
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008443957
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013723695
+      }
+    ],
+    "11.1 Upload raw data and processed artifacts to S3 bucket with versioning": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159278
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452011
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444007
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013760270
+      }
+    ],
+    "11.2 Create SageMaker training script compatible with SM environment (entry point, hyperparameters from env)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159323
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452065
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444055
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013761615
+      }
+    ],
+    "11.3 Configure ECR repository and push Docker image": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159388
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452108
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444096
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013762643
+      }
+    ],
+    "11.4 Deploy Streamlit dashboard on AWS App Runner with auto-scaling": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159432
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452161
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444157
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013763771
+      }
+    ],
+    "11.5 Configure HTTPS and basic access control": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159465
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452212
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444197
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013765028
+      }
+    ],
+    "11.6 Set up CloudWatch monitoring for dashboard health and latency": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159499
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452284
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444241
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013766218
+      }
+    ],
+    "11.7 Write docs/deployment.md — step-by-step deployment instructions": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159550
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452342
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444290
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013724975
+      }
+    ],
+    "11.8 Write docs/cloud_learnings.md — which AWS services were used, why, configuration decisions, cost breakdown, what was learned, comparison to local execution, production recommendations": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159635
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452397
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444378
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013727130
+      }
+    ],
+    "11.9 Test end-to-end: trigger training → artifacts to S3 → dashboard reads from S3": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159695
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452446
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444424
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013767616
+      }
+    ],
+    "12.1 Write README.md — project overview, problem statement, setup instructions, usage guide, architecture diagram (mermaid), quick-start commands": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159734
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452512
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444494
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013732879
+      }
+    ],
+    "12.2 Write docs/methodology.md — data cleaning decisions, feature engineering rationale, model selection reasoning, 70/30 split justification, hyperparameter choices, ensemble weighting logic": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159805
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452564
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444572
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013734327
+      }
+    ],
+    "12.3 Write docs/limitations.md — model limitations, small dataset (1025 labels), single-inspection bridges (164 unseen), culvert vs bridge accuracy differences, conditions of unreliability, extreme age structures": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159905
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452617
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444615
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013736298
+      }
+    ],
+    "12.4 Write docs/delaware_adoption.md — phased adoption roadmap (5 phases), stakeholder descriptions (bridge engineers, planners, budget analysts, district managers, executives), value proposition with cost estimates, barriers to adoption with mitigations": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995159990
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452679
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444658
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013738414
+      }
+    ],
+    "12.5 Document all external libraries, AI tools, and resources used in docs/tools_and_resources.md": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160094
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452732
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444706
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013739825
+      }
+    ],
+    "12.6 Document assumptions about temporal ordering, data leakage prevention, GroupKFold split rationale, and no-withheld-data-usage rule": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160132
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452779
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444746
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013741653
+      }
+    ],
+    "12.7 Create reproducibility instructions in README: make all runs entire pipeline from raw data to final outputs": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160165
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452828
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444789
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013743142
+      }
+    ],
+    "12.8 Prepare final submission CSV (outputs/predictions/bridge_predictions.csv) with all 875 observation IDs, predicted_next_rating, deterioration_probability": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160248
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996452946
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444841
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013744732
+      }
+    ],
+    "12.9 Final review — verify all 11 challenge rules are satisfied; check predictions CSV has 875 rows; confirm disclaimer present in dashboard": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160329
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453002
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444890
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013746447
+      }
+    ],
+    "13.1 Write Property 1 test: imputation preserves row count (Hypothesis, min 200 examples)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160366
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453051
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008444989
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008491493
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008953043
+      }
+    ],
+    "13.2 Write Property 2 test: categorical decode/encode round-trip for all coded fields": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160405
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453095
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445056
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008963740
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009225983
+      }
+    ],
+    "13.3 Write Property 3 test: rating predictions bounded [0, 9] after clipping": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160446
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453150
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445097
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008965079
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009226952
+      }
+    ],
+    "13.4 Write Property 4 test: rate-of-change produces N-1 valid values for N inspections per bridge": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160483
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453209
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445143
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009239101
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009463470
+      }
+    ],
+    "13.5 Write Property 5 test: first observation gets default months_since_previous_inspection = 24.0": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160531
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453257
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445189
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009240507
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009464571
+      }
+    ],
+    "13.6 Write Property 6 test: no future leakage — for training obs at time t, no features from same bridge at time > t": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160608
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453307
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445231
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009474836
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787009706821
+      }
+    ],
+    "13.7 Write Property 7 test: prediction interval contains point estimate (lower <= prediction <= upper)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160682
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453353
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445275
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010224373
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010426153
+      }
+    ],
+    "13.8 Write Property 8 test: classification probability in [0, 1] for all observations": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160715
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453412
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445327
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010225414
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010427202
+      }
+    ],
+    "13.9 Write Property 9 test: risk score in [0, 1] for all bridges": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160756
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453463
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445373
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010437554
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011026156
+      }
+    ],
+    "13.10 Write Property 10 test: AADT tiebreaker ordering (equal risk → higher AADT ranks first)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160789
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453511
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445423
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010438948
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011027293
+      }
+    ],
+    "13.11 Write Property 11 test: priority tier monotonicity (higher risk → same or more severe tier)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160836
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453562
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445501
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010440195
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011028333
+      }
+    ],
+    "13.12 Write Property 12 test: top-k features returns exactly k=5 features sorted by |SHAP| descending": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160901
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453624
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445541
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011040726
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011348671
+      }
+    ],
+    "13.13 Write Property 13 test: scenario simulator monotonicity (more cycles deferred → equal or lower predicted rating)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995160967
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453663
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445592
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011042223
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011350039
+      }
+    ],
+    "13.14 Write Property 14 test: culvert handling consistency (deck/super/sub condition not used as features for culvert-type structures)": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995161019
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453740
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445638
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010442078
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011029712
+      }
+    ],
+    "13.15 Write integration test: full pipeline on complete dataset completes without error and produces 875-row prediction CSV": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995161071
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453827
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445678
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011363068
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011549421
+      }
+    ],
+    "13.16 Ensure make test runs all tests (unit + property + integration) and reports coverage; target >80% line coverage on src/": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995161117
+      },
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786996453911
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787008445730
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011365136
+      },
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011551015
+      }
+    ],
+    "1. Project Setup & Repository Structure": [
+      {
+        "executionId": "ce13b824-221b-4439-beef-1dfe2fa9566f",
+        "chatSessionId": "sess_a599cf87-f444-4ce8-80c8-84a9ce96a56e",
+        "timestamp": 1786995793971
+      }
+    ],
+    "2. Data Ingestion & Cleaning Pipeline": [
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786997852454
+      }
+    ],
+    "3. Feature Engineering": [
+      {
+        "executionId": "2ebc5379-17f7-4845-a516-13d8e8a44746",
+        "chatSessionId": "sess_d1cfb7c5-a433-475d-b7b5-ea1696c9eeb3",
+        "timestamp": 1786999997782
+      }
+    ],
+    "4. Rating Regression Model Training": [
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010207831
+      }
+    ],
+    "5. Deterioration Classification Model Training": [
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010423723
+      }
+    ],
+    "6. [optional] Survival Analysis Model": [
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787010424957
+      }
+    ],
+    "7. Ensemble & Test Predictions": [
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011547994
+      }
+    ],
+    "13. Property-Based & Unit Tests": [
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787011551105
+      }
+    ],
+    "9. Prioritization & Scenario Simulator": [
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787012350799
+      }
+    ],
+    "8. Model Explainability (SHAP)": [
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013692765
+      }
+    ],
+    "10. Streamlit Dashboard": [
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013723848
+      }
+    ],
+    "12. Documentation & Final Submission": [
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013746635
+      }
+    ],
+    "11. [optional] AWS Deployment & Cloud Documentation": [
+      {
+        "executionId": "180126c6-c0f4-4a26-a87c-7d616aaa4e92",
+        "chatSessionId": "sess_26d60058-382c-41fe-81a5-741938d41d8d",
+        "timestamp": 1787013767702
+      }
+    ]
+  }
+}

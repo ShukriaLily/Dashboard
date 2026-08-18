@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+
+# Large data files
+bridge_track/
+*.csv
+
+# Model artifacts
+*.joblib
+*.pkl
+
+# Parquet files
+*.parquet
+
+# Outputs
+outputs/artifacts/*
+outputs/predictions/*
+outputs/reports/*
+!outputs/**/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage reports
+htmlcov/
+.coverage
