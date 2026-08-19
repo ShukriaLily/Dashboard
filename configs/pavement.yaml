@@ -1,0 +1,22 @@
+# =============================================================================
+# Pavement Data Loading Configuration
+# =============================================================================
+# Controls how raw HPMS pavement history data is loaded, joined with labels,
+# and verified before feature engineering.
+
+# Paths to input data files (relative to project root).
+history_path: "pavement_track/hpms_pavement_history_2021_2024.csv"
+labels_path: "pavement_track/pavement_training_labels.csv"
+test_path: "pavement_track/pavement_test_observations.csv"
+diagnostics_path: "pavement_dashboard_diagnostics.csv"
+schema_path: "pavement_dashboard_schema.json"
+
+# Expected row and column counts for verification gate.
+expected_history_rows: 135234
+expected_history_columns: 27
+expected_labeled_rows: 7836
+expected_test_rows: 45126
+
+# Output artifact paths (relative to project root).
+output_parquet: "outputs/artifacts/pavement_clean.parquet"
+column_manifest: "outputs/reports/pavement_column_manifest.json"

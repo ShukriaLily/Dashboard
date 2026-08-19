@@ -2,122 +2,111 @@
 
 This document identifies known limitations, conditions of unreliability, and situations where predictions should receive additional human review.
 
-## 1. Small Training Dataset
+## No Safety Determination
 
-**Constraint**: Only 1,025 labeled training observations across ~711 bridges.
+Predictions do not declare assets safe or unsafe. The models produce no safety determination, no prediction of structural collapse, and no automated maintenance schedule. All outputs are decision-support aids for inspection prioritization only, per CHALLENGE_RULES.md rules 1, 2, and 11.
 
-**Impact**:
-- Limited model complexity — deep architectures or large feature sets risk overfitting
-- Validation metrics have high variance due to small validation set (~307 samples)
-- Rare deterioration patterns (e.g., rapid multi-point declines) are poorly represented
-- Confidence intervals may be miscalibrated for underrepresented bridge types
+## Narrative Limitations
 
-**Mitigation**: Conservative hyperparameters, regularization, early stopping, and ensemble averaging to reduce variance.
+Narratives are generated from numeric model outputs using Amazon Bedrock foundation models. Generated text can be factually incorrect or incomplete. Narratives inherit the limitations of the underlying models. Each narrative requires review by a qualified person before it informs an inspection decision.
 
-## 2. Unseen Bridges (164 Test-Only)
+## Foundation Model Scope
 
-**Constraint**: 164 of the 875 test observations come from bridges with no training labels.
+The Bedrock foundation models named in the Permitted Model Set generate explanatory narrative text only. Those models contribute nothing to any numeric prediction. Every numeric prediction and every accuracy value reported derives from the gradient-boosting models and the survival models trained on the challenge data.
 
-**Impact**:
-- The model must generalize to bridges it has never seen outcomes for
-- No bridge-specific historical deterioration pattern is available for these structures
-- Predictions rely entirely on feature-based similarity to bridges in the training set
-- These predictions likely have higher uncertainty than bridges with training history
+Substituting any Permitted Model Set member for the Primary Model or the Fallback Model changes narrative wording, invocation cost, and invocation latency while leaving every value in every submission output and every metrics report unchanged.
 
-**Mitigation**: Geographic cluster features provide "neighborhood" context. Prediction intervals are wider for these bridges. Dashboard flags high-uncertainty predictions.
+## Direction Inversion
 
-## 3. Culvert vs. Non-Culvert Differences
+IRI is inverted relative to NBI condition ratings: a higher IRI value indicates worse pavement condition, while a higher NBI rating indicates better bridge condition. Every component that computes a condition direction applies the asset-class-specific direction and records the applied asset class in its output metadata.
 
-**Constraint**: Culverts have fundamentally different structural characteristics from bridges (no deck, superstructure, or substructure).
+## Per-Asset Human-Review Conditions
 
-**Impact**:
-- Feature engineering differs: rate-of-change features for deck/super/sub are not applicable to culverts
-- Training data includes both types, but the model may not fully capture culvert-specific deterioration patterns
-- Culvert proportion in training vs. test may differ, affecting generalization
+The following conditions warrant additional human review before acting on a prediction:
 
-**Mitigation**: `is_culvert` flag allows the model to learn different patterns. Separate handling ensures culvert_condition is the sole rating for culverts. Deck/super/sub features are excluded for culvert structures.
+### Bridge
 
-## 4. Single-Inspection Bridges
+| Condition | Threshold | Config Key | Config File |
+|-----------|-----------|------------|-------------|
+| Prediction interval width | > 2 rating points | `review_thresholds.interval_width_rating_points` | `configs/prioritization.yaml` |
+| Deterioration probability | within 0.4 to 0.6 inclusive | — | — |
+| Narrative source | `fallback` | — | — |
 
-**Constraint**: Some bridges have only one historical inspection observation.
+### Pavement
 
-**Impact**:
-- Rate-of-change features cannot be computed (defaulted to 0)
-- No longitudinal trend information is available
-- The model cannot learn this bridge's trajectory — only its current state and structural attributes
-- Predictions for these bridges are less reliable
+| Condition | Threshold | Config Key | Config File |
+|-----------|-----------|------------|-------------|
+| Prediction interval width | > 40 IRI units | `review_thresholds.interval_width_iri` | `configs/prioritization.yaml` |
+| Deterioration probability | within 0.4 to 0.6 inclusive | — | — |
+| Narrative source | `fallback` | — | — |
+| Extreme IRI flag | `iri_extreme_flag = true` | — | — |
+| Date fallback flag | `iri_date_is_fallback = true` | — | — |
 
-**Mitigation**: Default values (0 for deltas, 24 months for inspection gap) provide neutral assumptions. Geographic cluster features offer partial compensation through neighborhood trends.
+## Pavement Data-Quality Limitations
 
-## 5. Extreme Age Structures
+### Missing-Value Fractions
 
-**Constraint**: Some bridges are very old (100+ years) or very new (< 5 years).
+The pavement source data carries substantial missing values in key columns:
 
-**Impact**:
-- Very old bridges may have non-linear deterioration patterns not captured by the training data
-- Very new bridges may have insufficient inspection history for trend detection
-- The training set may not represent the full age distribution of the test set
-- Age-interaction features may extrapolate beyond observed ranges
+| Column | Missing Fraction |
+|--------|-----------------|
+| `iri_value_type` | 99.99% |
+| `faulting` | 94.5% |
+| `year_last_improvement` | 92.8% |
+| `year_last_construction` | 92.77% |
+| `sample_id` | 88.47% |
+| `nhs` | 78.83% |
+| `section_length` | 62.57% |
+| `aadt` | 26.93% |
 
-**Mitigation**: Age features are used in interaction terms but not as sole predictors. The model's tree-based structure naturally handles non-linear relationships within the observed range.
+Only 7,836 of 135,234 pavement observations carry prediction labels.
 
-## 6. Temporal Limitations
+### Pavement Distress Missing Values (Labeled Rows)
 
-**Constraint**: The model is trained on a specific temporal window (2020-2025).
+Among the 7,836 labeled pavement observations used for model training:
 
-**Impact**:
-- Does not account for future climate change effects on deterioration rates
-- Cannot predict sudden events (vehicle strikes, floods, earthquakes, scour events)
-- Assumes historical deterioration patterns continue into the future
-- Seasonal effects within inspection cycles are not modeled
+| Distress Measure | Missing Fraction |
+|-----------------|-----------------|
+| Cracking | 78% |
+| Rutting | 78% |
+| Faulting | 93% |
 
-**Mitigation**: The system is designed for periodic retraining as new inspection data becomes available. Predictions should be updated after major events.
+Presence indicators (`*_present`) distinguish a recorded zero from a missing measurement, ensuring the model treats absence as informative rather than as zero distress.
 
-## 7. Discrete Ordinal Ratings
+## Disaggregated Metrics
 
-**Constraint**: NBI ratings are integers 0-9, but regression models produce continuous values.
+Evaluation metrics are disaggregated by county, by functional class, and by asset subtype (culverts vs. bridges for the bridge track; `surface_type` groups for the pavement track). The repository states whether prediction quality differs across those groups rather than asserting uniform quality. Where a disaggregation group holds fewer than 30 evaluation observations, the observation count is reported and the group metric is labeled as low-confidence.
 
-**Impact**:
-- Predicted values like 5.7 must be interpreted (closer to 6 than 5)
-- Clipping to [0, 9] artificially truncates the prediction distribution at boundaries
-- Prediction intervals near 0 or 9 may be asymmetric
+For pavement, county disaggregation is unavailable because the HPMS pavement source contains no county field. Pavement metrics are disaggregated by `functional_system` and `surface_type` only, with the reason recorded as a Metric_Unavailable_Reason.
 
-**Mitigation**: Predictions are presented as continuous values (more informative than rounded integers). The dashboard shows both the continuous prediction and the implied condition class. Clipping count is logged for transparency.
+## Data-Leakage Prevention
 
-## 8. Class Imbalance
+### Temporal Ordering of Features
 
-**Constraint**: Deterioration events may be relatively rare in the training data.
+For any training observation at time t for asset a, features contain information only from asset a at time <= t. Rate-of-change and trend features are computed from measurements strictly preceding the observation. First observations receive explicit missing values (pavement) or default values (bridge) rather than imputed future information.
 
-**Impact**:
-- The classifier may be biased toward predicting "no deterioration"
-- Precision-recall tradeoff affects which bridges are flagged as at-risk
-- Calibrated probabilities may still be poorly estimated for the rare class
+### Splitting by Asset Identifier (GroupShuffleSplit)
 
-**Mitigation**: `scale_pos_weight` addresses training imbalance. Isotonic calibration adjusts probability estimates on the validation set. PR-AUC is used alongside ROC-AUC for evaluation.
+Both asset classes use GroupShuffleSplit grouped by the asset identifier (`challenge_bridge_id` for bridges, `challenge_segment_id` for pavement) to ensure no asset spans both the training and evaluation partitions. This prevents the model from learning asset-specific patterns and then being evaluated on the same asset — which would inflate metrics.
 
-## 9. Geographic Generalization
+### No External Data Reconstruction
 
-**Constraint**: Training data covers a subset of Delaware counties and bridge types.
+No later-version NBI record, later-version HPMS record, or Delaware Open Data record was used to reconstruct a withheld outcome, per CHALLENGE_RULES.md rules 7 and 8.
 
-**Impact**:
-- Bridges in underrepresented geographic areas may receive less reliable predictions
-- Geographic cluster features are meaningless for bridges in clusters with no training examples
-- Urban vs. rural deterioration differences may not be fully captured
+## Bridge-Specific Limitations
 
-**Mitigation**: Cluster features degrade gracefully (default to zero for unknown clusters). The prioritization framework considers multiple risk factors beyond geography.
+- **Small training dataset**: 1,025 labeled training observations across approximately 711 bridges limits model complexity and produces higher metric variance.
+- **Unseen bridges**: 164 of 875 test observations come from bridges with no training labels; predictions rely entirely on feature-based similarity.
+- **Culvert vs. non-culvert differences**: Fundamentally different structural characteristics; separate handling ensures culvert_condition is the sole rating for culverts.
+- **Single-inspection bridges**: Rate-of-change features cannot be computed (defaulted to 0); predictions for these bridges are less reliable.
+- **Discrete ordinal ratings**: NBI ratings are integers 0-9 but regression produces continuous values; clipping to [0, 9] may truncate the distribution at boundaries.
 
-## 10. Conditions Requiring Additional Human Review
+## Pavement-Specific Limitations
 
-Predictions should receive additional scrutiny when:
-
-1. **Prediction interval width > 2 rating points** — high model uncertainty
-2. **Bridge is in the 164 unseen-only set** — no historical labels available
-3. **Bridge has only 1 inspection** — no trend information
-4. **Bridge age > 80 years** — extrapolation beyond typical training patterns
-5. **Scour critical rating is poor** — sudden failure risk not captured by gradual models
-6. **Culvert with unusual condition pattern** — different deterioration mechanics
-7. **Recent major event** (flood, vehicle strike) — model cannot predict discontinuities
-8. **Prediction differs substantially from engineer's expectation** — may indicate data quality issues
+- **Cross-sectional model dominance**: 93.7% of labeled rows are first-measurement observations, meaning trend features are missing for nearly all training data. Cross-sectional features (current IRI, distress, surface type, functional system, AADT) carry the model. This is not a longitudinal model.
+- **Extreme IRI values**: 2,893 rows have IRI > 400 (max 2,977). Huber loss with alpha=25.0 prevents these from dominating the objective, but predictions at the extremes carry higher uncertainty.
+- **No geographic identifiers**: The pavement source contains no county, route, latitude, or longitude — limiting spatial analysis to functional-class corridor comparisons only.
+- **Low deterioration prevalence**: Only 264 of 7,836 labeled rows (3.37%) show `iri_increase_ge_10 = true`, requiring scaled positive-class weighting and making single-split metrics unstable.
 
 ## Important Disclaimer
 
@@ -127,4 +116,4 @@ These predictions are decision-support outputs for inspection and maintenance pl
 - Automated maintenance decisions
 - Predictions of structural failure or collapse
 
-All predictions require review by qualified bridge engineers before informing operational decisions.
+All predictions require review by qualified engineers before informing operational decisions.

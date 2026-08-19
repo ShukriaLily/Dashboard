@@ -1,0 +1,69 @@
+# =============================================================================
+# Bedrock Configuration — configs/bedrock.yaml
+# =============================================================================
+# All keys required by Requirement 22.1.
+# Environment variables override file values (BEDROCK_<UPPER_SNAKE>).
+# Validates: Requirements 22.1, 22.3, 22.4, 22.5
+
+# Master enable flag. When false, no credential resolution is attempted and
+# every narrative request returns Fallback_Narrative.
+enabled: false
+
+# Region for the bedrock-runtime client.
+region: "us-east-1"
+
+# Model identifiers — must be members of the Permitted_Model_Set.
+primary_model: "anthropic.claude-haiku-4-5-20251001-v1:0"
+fallback_model: "anthropic.claude-3-haiku-20240307-v1:0"
+
+# Optional inference profile identifier. Used for a single further attempt
+# when Bedrock reports the model must be invoked through an inference profile.
+inference_profile: ""
+
+# Permitted_Model_Set — verified available in us-east-1.
+permitted_model_set:
+  - "anthropic.claude-haiku-4-5-20251001-v1:0"
+  - "anthropic.claude-3-haiku-20240307-v1:0"
+  - "anthropic.claude-opus-5"
+  - "anthropic.claude-sonnet-5"
+  - "anthropic.claude-opus-4-8"
+  - "anthropic.claude-opus-4-7"
+  - "anthropic.claude-opus-4-6-v1"
+  - "anthropic.claude-sonnet-4-6"
+  - "amazon.nova-premier-v1:0"
+  - "amazon.nova-pro-v1:0"
+  - "amazon.nova-2-lite-v1:0"
+
+# Timeouts (seconds).
+read_timeout_s: 20
+connect_timeout_s: 5
+total_ceiling_s: 90
+
+# Retry configuration.
+max_retries: 3
+
+# Token budget.
+max_output_tokens_per_invocation: 400
+max_output_tokens_per_session: 10000
+
+# Temperature for generation.
+temperature: 0.2
+
+# Prompt version identifier.
+prompt_version: "pv1"
+
+# Word count bands.
+word_band_min: 80
+word_band_max: 150
+briefing_word_band_min: 120
+briefing_word_band_max: 250
+
+# Cache settings.
+cache_ttl_days: 30
+cache_dir: "outputs/artifacts/narrative_cache"
+
+# Feature label map location.
+feature_label_map_path: "configs/feature_labels.yaml"
+
+# CloudWatch metric namespace (P2).
+metric_namespace: "PredictiveAssetMaintenance/Narratives"

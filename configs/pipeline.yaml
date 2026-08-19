@@ -1,0 +1,19 @@
+# Pipeline configuration — per-stage random seeds for reproducibility (R9.3)
+# Each seed is recorded in outputs/reports/pipeline_run.json alongside results.
+
+seeds:
+  bridge_clean: 42
+  bridge_features: 42
+  bridge_train: 42
+  bridge_classify: 42
+  bridge_predict: 42
+  bridge_prioritize: 42
+  pavement_load: 42
+  pavement_features: 42
+  pavement_train: 42
+  pavement_classify: 42
+  pavement_predict: 42
+  pavement_prioritize: 42
+  validate_bridge: 42
+  validate_pavement: 42
+  submission: 42

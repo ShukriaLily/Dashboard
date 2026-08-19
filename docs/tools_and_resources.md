@@ -52,6 +52,7 @@ This document lists all external libraries, tools, AI assistance, and resources 
 | AWS App Runner | Dashboard hosting |
 | AWS ECR | Container registry |
 | AWS CloudWatch | Monitoring and logging |
+| Amazon Bedrock | Foundation model inference for narrative generation |
 | boto3 >= 1.34.0 | AWS SDK for Python |
 
 ## Development and Testing Tools
@@ -72,23 +73,62 @@ This document lists all external libraries, tools, AI assistance, and resources 
 | Docker | Containerized execution environment |
 | pip / setuptools | Package management and installation |
 | GitHub Actions | CI/CD (linting, type-checking, testing) |
+| AWS CDK (TypeScript) | Infrastructure as Code for AWS deployment |
 
 ## Data Sources
 
 | Source | Usage |
 |--------|-------|
-| Delaware NBI Bridge Data (provided) | Primary training and test data |
+| Delaware NBI Bridge Data (provided) | Primary training and test data for bridge asset class |
 | Bridge Data Dictionary (provided) | Categorical code mappings |
+| HPMS Pavement History (provided) | Primary training and test data for pavement asset class (135,234 observations) |
+| Pavement Training Labels (provided) | 7,836 labeled outcomes for pavement model training |
+| Pavement Test Observations (provided) | 45,126 observations requiring predictions |
+| Pavement Dashboard Diagnostics (provided) | Column retention and role decisions |
+| Pavement Dashboard Schema (provided) | IRI thresholds and field groupings |
 
 No external NBI, HPMS, Delaware Open Data, or equivalent source records were used to reconstruct withheld evaluation outcomes (per Challenge Rule #7).
 
 ## AI Tools and Assistance
+
+### Development Assistance
 
 | Tool | Usage |
 |------|-------|
 | AI coding assistant | Code generation assistance for pipeline development, feature engineering logic, test implementation, and documentation writing |
 
 AI assistance was used as a development accelerator. All generated code was reviewed, tested, and validated against the challenge requirements. The AI did not have access to test labels or evaluation outcomes.
+
+### Amazon Bedrock — Foundation Model Integration
+
+| Item | Value |
+|------|-------|
+| Service | Claude on Amazon Bedrock |
+| Primary Model | `anthropic.claude-haiku-4-5-20251001-v1:0` |
+| Fallback Model | `anthropic.claude-3-haiku-20240307-v1:0` |
+| Region | `us-east-1` |
+| Purpose | Convert numeric model outputs into plain-English narrative explanations for both bridge and pavement asset classes |
+
+**Prediction Context fields transmitted to Bedrock:**
+- Asset class (bridge or pavement)
+- Asset identifier
+- Current condition value
+- Predicted next condition value
+- Deterioration probability
+- Prediction interval lower and upper bounds
+- Risk score
+- Priority tier
+- Ranked list of top contributing factors with contribution values
+
+Narratives are produced from these Prediction Context fields and from no data source beyond the sources documented in this file.
+
+**Foundation-Model Scope Disclosure (Requirement 29):**
+
+Bedrock is designed as a narrative layer but is not yet active in P0. The foundation models generate explanatory narrative text only. They contribute nothing to any numeric prediction. Every numeric prediction and every accuracy value reported derives from the gradient-boosting models and the survival models trained on the challenge data.
+
+**Numeric Precedence Rule:**
+
+Where a generated narrative and a numeric model prediction disagree, the numeric prediction produced by the trained model is authoritative. Numbers displayed in the dashboard always come from model outputs, never from narrative text.
 
 ## References
 

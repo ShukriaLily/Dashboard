@@ -56,3 +56,77 @@ scenario_simulator:
   max_deferred_cycles: 5
   # Cost multiplier per deferred cycle (maintenance cost grows with delay).
   cost_multiplier_per_cycle: 1.3
+
+# =============================================================================
+# Pavement Prioritization & Risk Scoring
+# =============================================================================
+# Pavement risk scores are on a 0–100 scale (D11), distinct from the bridge
+# 0–1 scale above.  Tier boundaries use the same vocabulary.
+
+pavement:
+  # --- Risk score weights (must sum to 1.0) ---
+  # Formula:
+  #   risk_score = w1*normalize(predicted_iri)
+  #              + w2*deterioration_probability
+  #              + w3*condition_severity_score
+  #              + w4*normalize(log1p(aadt))
+  risk_weights:
+    predicted_iri: 0.30           # Higher predicted IRI → higher risk
+    deterioration_prob: 0.35      # Higher P(iri_increase_ge_10) → higher risk
+    condition_severity: 0.20      # Current IRI_Class severity (Poor=1, Fair=0.5, Good=0)
+    aadt: 0.15                    # Higher traffic volume → greater consequence
+
+  # --- Condition severity mapping (same labels, IRI-derived) ---
+  condition_severity_scores:
+    Poor: 1.0
+    Fair: 0.5
+    Good: 0.0
+
+  # --- Priority tier thresholds (0–100 scale per D11) ---
+  tier_thresholds:
+    Critical: 80.0               # risk_score > 80.0 → Critical
+    High: 60.0                   # risk_score > 60.0 → High
+    Medium: 35.0                 # risk_score > 35.0 → Medium
+    # Anything ≤ 35.0 is Low
+
+  # --- Tiebreaker ---
+  tiebreaker: "aadt desc, pavement_observation_id asc"
+
+  # --- Scenario simulator for pavement ---
+  # Reuses the bridge cost_multiplier_per_cycle (1.3) but with a 12-month
+  # inspection cycle based on the measured median months_to_next_measurement.
+  # Cost implications are relative multipliers only; no dollar figures.
+  scenario_simulator:
+    cycle_months: 12
+    max_deferred_cycles: 5
+    cost_multiplier_per_cycle: 1.3
+    cost_basis: "relative multiplier per deferred cycle; no absolute dollar amount"
+
+# =============================================================================
+# Review Thresholds (cross-asset)
+# =============================================================================
+# Prediction-interval widths above which a result is flagged for human review.
+
+review_thresholds:
+  interval_width_rating_points: 2.0    # Bridge: flag if interval > 2 NBI points
+  interval_width_iri: 40.0             # Pavement: flag if interval > 40 IRI units
+
+# =============================================================================
+# Model Validation Configuration
+# =============================================================================
+# Parameters used by ModelValidator (src/models/validation_metrics.py) when
+# computing the accuracy-evidence metrics defined in Requirement 26.
+
+validation:
+  # --- MAPE floor per asset class ---
+  # Observations with y_true below this value are excluded from the MAPE
+  # calculation to avoid division-by-small-number distortion.
+  mape_floor:
+    bridge: 3.0
+    pavement: 50.0
+
+  # --- IRI tolerance (pavement only) ---
+  # Within_Tolerance_Percentage counts a prediction as "within tolerance" when
+  # |y_pred - y_true| <= this value (IRI units).  Bridge tolerance is fixed at
+  # 1.0 NBI rating point in code (R26.6).
+  iri_tolerance: 10.0

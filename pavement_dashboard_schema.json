@@ -1,0 +1,34 @@
+{
+  "asset_type": "pavement",
+  "identifiers": [
+    "pavement_observation_id",
+    "challenge_segment_id"
+  ],
+  "current_condition": [
+    "current_iri",
+    "current_condition",
+    "distance_to_poor",
+    "near_poor",
+    "cracking_percent",
+    "rutting",
+    "faulting"
+  ],
+  "asset_context": [
+    "source_year",
+    "surface_type",
+    "functional_system",
+    "maintenance_operations"
+  ],
+  "prediction_fields": [
+    "next_iri",
+    "iri_increase_ge_10"
+  ],
+  "data_quality": [
+    "iri_extreme_flag"
+  ],
+  "iri_thresholds": {
+    "good": "<95",
+    "fair": "95-170",
+    "poor": ">170"
+  }
+}

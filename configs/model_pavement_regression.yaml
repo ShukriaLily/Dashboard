@@ -1,0 +1,51 @@
+# =============================================================================
+# Pavement IRI Regression Model Configuration
+# =============================================================================
+# Hyperparameters for predicting next_iri (continuous, non-negative).
+# Uses a LightGBM regressor with Huber loss (D4) for robustness to IRI extremes.
+# No exclusion, no winsorization, no target transform.
+
+# --- Training setup ---
+validation_fraction: 0.3
+split_method: "group_shuffle_split"
+group_column: "challenge_segment_id"
+
+# Early stopping: halt training when validation metric stops improving.
+early_stopping_rounds: 100
+
+# Random seed for reproducibility.
+random_seed: 42
+
+# --- LightGBM Regressor (Huber objective per D4 / R3.11) ---
+lightgbm:
+  objective: "huber"            # Robust to IRI extremes (R3.11 treatment)
+  alpha: 25.0                   # Huber delta — transition point between L2 and L1
+  metric: "mae"                 # Mean Absolute Error as primary metric
+  n_estimators: 5000            # Max boosting rounds (early stopping will cut short)
+  learning_rate: 0.05
+  max_depth: 8
+  num_leaves: 127               # 2^max_depth - 1
+  min_child_samples: 10         # Minimum data in a leaf
+  subsample: 0.8                # Row subsampling per tree
+  colsample_bytree: 0.8        # Feature subsampling per tree
+  reg_alpha: 0.01              # L1 regularization
+  reg_lambda: 0.1              # L2 regularization
+  verbose: -1                   # Suppress training logs
+  random_state: 42
+
+# --- Quantile regression for prediction intervals (D5) ---
+# Produces lower (5th percentile) and upper (95th percentile) bounds
+# for a nominal 90% prediction interval.
+quantile:
+  levels: [0.05, 0.95]
+  objective: "quantile"
+  n_estimators: 5000
+  learning_rate: 0.05
+  max_depth: 8
+  num_leaves: 127
+
+# --- Post-processing ---
+# IRI is non-negative (no upper bound). Clip lower bound at 0.
+clip_range:
+  min: 0.0
+  max: null                     # No upper clip — IRI can be very high

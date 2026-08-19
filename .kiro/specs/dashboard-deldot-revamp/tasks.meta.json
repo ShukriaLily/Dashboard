@@ -1,0 +1,343 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Add `load_shap_values()` function to `data_loader.py`": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492348
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075501200
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075602381
+      }
+    ],
+    "1.2 Add `load_feature_importance()` function to `data_loader.py`": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492413
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075502114
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075603663
+      }
+    ],
+    "2.1 Create `src/dashboard/components/charts.py`": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492449
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075503100
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075604280
+      }
+    ],
+    "3.1 Create `src/dashboard/pages/priority_dashboard.py` with `render()` entry point and KPI banner": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492482
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075609788
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075800979
+      }
+    ],
+    "3.2 Implement priority table in `priority_dashboard.py`": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492572
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075807409
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076148173
+      }
+    ],
+    "3.3 Implement secondary visualizations in `priority_dashboard.py`": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492675
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075808265
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076149207
+      }
+    ],
+    "4.1 Create `src/dashboard/pages/model_confidence.py` with plain-English explanation section": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492709
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075610837
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075801907
+      }
+    ],
+    "4.2 Implement confidence visualizations in `model_confidence.py`": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492736
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075809194
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076147309
+      }
+    ],
+    "5.1 Create `src/dashboard/pages/about_methodology.py`": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492771
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075611716
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075802717
+      }
+    ],
+    "6.1 Add condition comparison section to `bridge_explorer.py`": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492804
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075810110
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076146378
+      }
+    ],
+    "6.2 Add SHAP feature importance chart to `bridge_explorer.py`": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492837
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076153406
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076365982
+      }
+    ],
+    "6.3 Add risk score decomposition chart to `bridge_explorer.py`": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492883
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076154242
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076365111
+      }
+    ],
+    "6.4 Add historical trend sparkline to `bridge_explorer.py`": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492915
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076155225
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076364116
+      }
+    ],
+    "6.5 Wire Bridge Explorer to use session state for pre-selection": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492948
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076371118
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076514871
+      }
+    ],
+    "7.1 Update `app.py` navigation to new 7-page structure": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075492981
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076371322
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076513944
+      }
+    ],
+    "8. Checkpoint - Ensure all pages render": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075493014
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076533924
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076704652
+      }
+    ],
+    "11. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075493055
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076718078
+      },
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076861952
+      }
+    ],
+    "1. Data layer additions": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075603701
+      }
+    ],
+    "2. Shared chart components": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075604315
+      }
+    ],
+    "5. About & Methodology page": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787075802759
+      }
+    ],
+    "4. Model Confidence page": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076147358
+      }
+    ],
+    "3. Maintenance Priority page": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076149244
+      }
+    ],
+    "7. App navigation restructure": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076513998
+      }
+    ],
+    "6. Bridge Explorer enhancements": [
+      {
+        "executionId": "a38487ad-ad96-47ac-8b37-234763a86fe7",
+        "chatSessionId": "sess_ee92f4cf-21a2-492e-ac7a-8adf59fd7bee",
+        "timestamp": 1787076514970
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+
+# Version control
+.git/
+
+# Build artifacts and outputs
+outputs/
+htmlcov/
+
+# Test and tool caches
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+
+# IaC tooling
+infra/node_modules/
+infra/cdk.out/
+
+# Notebooks
+notebooks/
+*.ipynb
+
+# Large data files (above 10 MB threshold)
+pavement_track/hpms_pavement_history_2021_2024.csv

@@ -1,0 +1,60 @@
+# =============================================================================
+# Pavement Classification Model Configuration
+# =============================================================================
+# Hyperparameters for predicting iri_increase_ge_10 (binary 0/1).
+# Uses LightGBM with scale_pos_weight computed from training data prevalence.
+# Expected: 264 positive / 7,572 negative → scale_pos_weight ≈ 28.68.
+
+# --- Training setup ---
+validation_fraction: 0.3
+split_method: "group_shuffle"
+group_column: "challenge_segment_id"
+
+# Early stopping on validation AUC.
+early_stopping_rounds: 50
+
+# Random seed for reproducibility.
+random_seed: 42
+
+# --- Class imbalance handling ---
+# scale_pos_weight is computed dynamically from training data:
+#   scale_pos_weight = n_negative / n_positive on the training partition
+# Set to "auto" to compute from data at train time.
+scale_pos_weight: "auto"
+
+# --- LightGBM Classifier ---
+lightgbm:
+  objective: "binary"
+  metric: "auc"
+  n_estimators: 1000
+  learning_rate: 0.05
+  max_depth: 6
+  num_leaves: 63
+  min_child_samples: 20
+  subsample: 0.8
+  colsample_bytree: 0.8
+  reg_alpha: 0.1
+  reg_lambda: 1.0
+  is_unbalance: false           # We use scale_pos_weight instead
+  verbose: -1
+
+# --- Cross-validation ---
+cv_folds: 5
+cv_scheme: "StratifiedGroupKFold"
+
+# --- Probability calibration ---
+calibration_method: "isotonic"
+calibration_bins: 10
+
+# --- Decision threshold ---
+# Threshold selected by argmax F1 on the evaluation partition (D3).
+threshold_criterion: "max_f1"
+threshold: 0.5  # initial default; overridden by optimize_threshold at train time
+
+# --- Labels ---
+primary_label: "iri_increase_ge_10"
+secondary_label: "iri_class_worsened"
+
+# --- Low-confidence floor ---
+# Any fold with fewer than this many positives triggers a low-confidence flag.
+low_confidence_min_positives: 30

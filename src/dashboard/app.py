@@ -1,14 +1,20 @@
 """Bridge Deterioration Prediction Dashboard — Main Entry Point.
 
-Validates: Requirement 7 (Decision-Support Dashboard)
+Validates: Requirements 1.1, 1.2, 1.3, 1.4, 1.5, 8.8, 10.1–10.7, 11.1–11.7
 
-Multi-page Streamlit application with navigation for:
-- Network Overview
+Multi-page Streamlit application with 12-page navigation structure:
+- Maintenance Priority (landing page)
 - Bridge Explorer
 - Historical Trends
-- Scenario Simulator
 - Geographic View
-- Narrative & Story
+- Model Confidence
+- Scenario Simulator
+- About & Methodology
+- Pavement Explorer
+- Pavement Priority
+- Model Validation
+- Executive Summary
+- Cross-Asset Network
 
 Usage:
     streamlit run src/dashboard/app.py
@@ -25,37 +31,57 @@ st.set_page_config(
 
 # Import page modules
 from src.dashboard.pages import (
-    network_overview,
+    about_methodology,
     bridge_explorer,
-    historical_trends,
-    scenario_simulator,
+    cross_asset,
+    executive_summary,
     geographic_view,
-    narrative,
+    historical_trends,
+    model_confidence,
+    model_validation,
+    pavement_explorer,
+    pavement_priority,
+    priority_dashboard,
+    scenario_simulator,
 )
 
 
 def main():
-    """Main dashboard application with multi-page navigation."""
+    """Main dashboard application with restructured navigation."""
 
-    # Define pages for navigation
+    # Define pages for navigation (Req 1.1: exact order)
     pages = {
-        "Network Overview": network_overview.render,
+        "Maintenance Priority": priority_dashboard.render,
         "Bridge Explorer": bridge_explorer.render,
         "Historical Trends": historical_trends.render,
-        "Scenario Simulator": scenario_simulator.render,
         "Geographic View": geographic_view.render,
-        "Narrative & Story": narrative.render,
+        "Model Confidence": model_confidence.render,
+        "Scenario Simulator": scenario_simulator.render,
+        "About & Methodology": about_methodology.render,
+        "Pavement Explorer": pavement_explorer.render,
+        "Pavement Priority": pavement_priority.render,
+        "Model Validation": model_validation.render,
+        "Executive Summary": executive_summary.render,
+        "Cross-Asset Network": cross_asset.render,
     }
 
     # Sidebar navigation
     st.sidebar.title("Bridge Deterioration\nPrediction Dashboard")
     st.sidebar.markdown("---")
 
+    # Support programmatic navigation from priority table (Req 1.5)
+    default_page = st.session_state.get("navigate_to", "Maintenance Priority")
+    default_index = list(pages.keys()).index(default_page) if default_page in pages else 0
+
     selection = st.sidebar.radio(
         "Navigate",
         options=list(pages.keys()),
-        index=0,
+        index=default_index,
     )
+
+    # Clear navigation state after use
+    if "navigate_to" in st.session_state:
+        del st.session_state["navigate_to"]
 
     # Render the selected page
     pages[selection]()

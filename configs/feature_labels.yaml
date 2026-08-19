@@ -1,0 +1,49 @@
+# =============================================================================
+# Feature Label Map — Pavement
+# =============================================================================
+# Maps raw model feature names to human-readable labels for display in the
+# dashboard, SHAP explanations, and Bedrock narrative prompts.
+# Referenced by Bedrock_Config feature_label_map_path.
+#
+# Validates: Requirements 5.7, 14.12
+
+# --- Condition features ---
+current_iri: "Current IRI Value"
+current_condition_ord: "Current Condition (Ordinal)"
+distance_to_poor: "Distance to Poor Threshold"
+near_poor: "Near Poor Condition"
+iri_extreme_flag: "Extreme IRI Flag"
+
+# --- Trend features ---
+iri_change_prev: "IRI Change from Previous"
+iri_change_per_month: "IRI Change per Month"
+iri_change_per_month_mean: "Average IRI Change per Month"
+n_prior_measurements: "Number of Prior Measurements"
+
+# --- Distress features ---
+cracking_percent: "Cracking Percentage"
+cracking_percent_present: "Cracking Data Available"
+rutting: "Rutting Depth"
+rutting_present: "Rutting Data Available"
+faulting: "Faulting Measurement"
+faulting_present: "Faulting Data Available"
+distress_measures_missing: "Missing Distress Measures Count"
+
+# --- Context features ---
+source_year: "Measurement Year"
+surface_type_cat: "Surface Type"
+functional_system_cat: "Functional System Class"
+maintenance_operations_cat: "Maintenance Operations"
+aadt: "Annual Average Daily Traffic"
+aadt_log: "Traffic Volume (log)"
+aadt_single_unit: "Single Unit Truck Traffic"
+aadt_combination: "Combination Truck Traffic"
+truck_share: "Truck Traffic Share"
+pavement_age: "Pavement Age (Years)"
+pavement_age_present: "Pavement Age Available"
+years_since_improvement: "Years Since Improvement"
+years_since_improvement_present: "Improvement Data Available"
+
+# --- Interaction features ---
+iri_x_aadt_log: "IRI x Traffic Volume"
+iri_x_prior_count: "IRI x Prior Measurement Count"

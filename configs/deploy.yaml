@@ -1,0 +1,33 @@
+# Deployment configuration for Predictive Asset Maintenance
+# Deploy_Config per Requirement 22.2
+
+# AWS region for all resources
+region: us-east-1
+
+# AWS account ID for identity verification
+account_id: "700587405264"
+
+# CloudFormation stack name
+stack_name: PredictiveAssetMaintenanceStack
+
+# App Runner service name
+service_name: predictive-asset-maintenance-dashboard
+
+# S3 artifact bucket configuration
+# Artifact_Bucket_Mode: "create" = CDK creates/configures the bucket
+#                       "reference" = CDK references existing bucket (no config changes)
+artifact_bucket_mode: create
+bucket_name: predictive-asset-maintenance-artifacts
+
+# CloudWatch log retention in days
+log_retention_days: 30
+
+# Resource tags applied to all taggable resources (Requirement 23.2)
+tags:
+  Project: PredictiveAssetMaintenance
+  Spec: bedrock-dashboard-iac
+  ManagedBy: aws-cdk
+  CostCenter: DelDOT-VIP
+
+# Optional: SNS topic ARN for CloudWatch alarm notifications
+# alarm_notification_topic_arn: ""
